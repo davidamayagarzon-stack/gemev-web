@@ -8,6 +8,7 @@ Primera versión estática inspirada en las capturas proporcionadas de Airo Buil
 - `style.css` — diseño visual y responsive.
 - `events.js` — lista centralizada de eventos del calendario.
 - `script.js` — menú móvil, calendario interactivo, tarjetas de eventos y formulario de contacto.
+- `CNAME` — dominio personalizado (`gemev.co`) para GitHub Pages.
 - `assets/gemev-logo.png` — logo de GEMEV.
 
 ## Cómo agregar o editar eventos
